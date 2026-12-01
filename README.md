@@ -8,7 +8,7 @@ NUS EE5112 (Human-Robot Interaction) MiniLab 1.3, Group 16 — **Chen ZiHan** (T
 
 **Results (from [`results/`](results))**: 29-command LLM parsing benchmark (gemini-3.1-flash-lite 29/29, local qwen2.5:3b 20/29);
 YOLOv8 object search: detection/grounding 12/12, approach 11/12, no contacts, mean 11.6 s.
-📄 [Report (PDF)](docs/report.pdf) · 🎬 [Task videos](../../releases)
+📄 [Report (PDF)](docs/report.pdf) · 🎬 Videos: [language commands](docs/media/task3_language_commands.mp4) · [object search](docs/media/task4_object_search.mp4)
 
 2-member group: Task 3 is the shared task (Student B wrote the parser and prompt, Student A the
 executor and chat thread); Student B leads Task 4. Bonus ownership is listed in section 3.
@@ -158,7 +158,7 @@ minilab/
 ├── tools/                   # evaluation scripts (section 5 below)
 ├── results/                 # evaluation tables, CSVs and logs used in the report
 ├── report/                  # the group report (PDF)
-└── docs/                    # report.pdf, media/ (task videos are attached to the GitHub release)
+└── docs/                    # report.pdf, media/ (GIF and compressed Task 3/4 videos)
 ```
 
 | Path | Role | Owner |
@@ -277,10 +277,10 @@ Notes:
 |------|-------------|---------|
 | `README.md` | 5 | This file: group, contributions, all five task pointers, install/run |
 | `docs/report.pdf` | 1–5 | Group report: cover page, task write-ups, evaluation tables, AI usage declaration |
-| [`Video_Task2.mp4`](../../releases) | 2 | Scene with objects, onboard camera view, timed move, closed-loop turn with `[TURN]` visible |
-| [`Video_Task3.mp4`](../../releases) | 3 | Typed English commands, terminal visible throughout: a multi-step command incl. a turn, a follow-up, a rejected command, `[CMD]`/`[EXEC]`/`[DONE]` |
-| [`Video_Task4.mp4`](../../releases) | 4 | Typed object-search commands, terminal visible throughout: same-class disambiguation ("go to the red chair") and an initially-not-visible target ("find the orange ball"), `[CMD]`/`[SEARCH]`/`[DETECT]`/`[FOUND]`/`[MISSION]` |
-| [`Video_Bonus.mp4`](../../releases) | bonus | Speech + multi-goal (`[STT]`), VQA (`[VLM]`), VLM grounding, stairs navigation |
+| `Video_Task2.mp4` (not included, size) | 2 | Scene with objects, onboard camera view, timed move, closed-loop turn with `[TURN]` visible |
+| [`task3_language_commands.mp4`](docs/media/task3_language_commands.mp4) | 3 | Typed English commands, terminal visible throughout: a multi-step command incl. a turn, a follow-up, a rejected command, `[CMD]`/`[EXEC]`/`[DONE]` |
+| [`task4_object_search.mp4`](docs/media/task4_object_search.mp4) | 4 | Typed object-search commands, terminal visible throughout: same-class disambiguation ("go to the red chair") and an initially-not-visible target ("find the orange ball"), `[CMD]`/`[SEARCH]`/`[DETECT]`/`[FOUND]`/`[MISSION]` |
+| `Video_Bonus.mp4` (not included, size) | bonus | Speech + multi-goal (`[STT]`), VQA (`[VLM]`), VLM grounding, stairs navigation |
 
 ---
 
