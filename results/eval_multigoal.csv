@@ -1,0 +1,6 @@
+mission,utterance,legs,parsed,parse_note,legs_ok,order_ok,visited,status,completed,fail_reason,time_s,ended_at
+0,visit the orange ball and then both chairs,3,n/a,,3,True,orange sports ball -> green chair -> red chair,ok,3/3,,70.1,chair_red
+1,go to the green chair and then the red chair,2,n/a,,1,False,green chair,failed,1/2,proximity d=0.96 m > 0.80 m,26.9,chair_red
+2,"first find the stop sign, then go to the blue ball",2,n/a,,2,True,red stop sign -> blue sports ball,ok,2/2,,27.8,ball_blue
+3,"go to the blue chair, then the orange ball, then the stop sign",3,n/a,,3,True,blue chair -> orange sports ball -> red stop sign,ok,3/3,,36.4,stop_sign
+4,visit both balls,2,n/a,,2,True,orange sports ball -> blue sports ball,ok,2/2,,22.0,ball_blue

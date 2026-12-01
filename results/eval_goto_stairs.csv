@@ -1,0 +1,8 @@
+trial,target,start,note,detected,grounded,status,reason,time_s,d_m,searched,contact
+0,red stop sign,"(0,0,0)",on the landing: climb six steps,True,True,SUCCESS,,9.3,0.6,False,False
+1,green chair,"(0,0,0)",past the descending flight: up and over,True,True,SUCCESS,,69.2,0.68,True,False
+2,orange sports ball,"(0,0,0)","past the flight, small target",True,True,SUCCESS,,80.8,0.54,True,False
+3,red chair,"(0,0,0)","furthest target, past the flight",True,True,SUCCESS,,83.7,0.75,True,False
+4,red stop sign,"(1.2,0,0)",start at the foot of the stairs,True,True,SUCCESS,,6.1,0.64,False,False
+5,green chair,"(6.6,0,0)",start past the flight (flat ground),True,False,SUCCESS,,14.5,0.75,True,False
+6,purple chair,"(0,0,0)",negative: object does not exist,n/a,n/a,FAIL,not-found-after-full-turn,100.8,n/a,True,False

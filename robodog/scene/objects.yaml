@@ -1,0 +1,57 @@
+scene_file: robodog/scene/lab_scene.xml
+robot_spawn:
+  position:
+  - 0.0
+  - 0.0
+  - 0.42
+  yaw_deg: 0.0
+note: 'Ground-truth poses: used ONLY for distance logging/evaluation, never for control.'
+objects:
+- name: chair_green
+  class: chair
+  color: green
+  position:
+  - 3.0
+  - 1.1
+  yaw_deg: 200.0
+  support_z: 0.0
+- name: chair_red
+  class: chair
+  color: red
+  position:
+  - 3.0
+  - -1.1
+  yaw_deg: 160.0
+  support_z: 0.0
+- name: chair_blue
+  class: chair
+  color: blue
+  position:
+  - -0.6
+  - 3.4
+  yaw_deg: -80.0
+  support_z: 0.0
+- name: ball_orange
+  class: sports ball
+  color: orange
+  position:
+  - -2.6
+  - 1.6
+  yaw_deg: 0.0
+  support_z: 0.0
+- name: ball_blue
+  class: sports ball
+  color: blue
+  position:
+  - 1.2
+  - -3.2
+  yaw_deg: 0.0
+  support_z: 0.0
+- name: stop_sign
+  class: stop sign
+  color: red
+  position:
+  - -2.8
+  - -1.8
+  yaw_deg: 30.0
+  support_z: 0.0

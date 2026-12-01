@@ -1,0 +1,50 @@
+scene_file: robodog/scene/stairs_scene.xml
+robot_spawn:
+  position:
+  - 0.0
+  - 0.0
+  - 0.42
+  yaw_deg: 0.0
+note: Bonus rough-terrain map. Ground-truth poses (and support_z) are used ONLY for
+  distance logging/evaluation, never for control.
+stairs:
+  rise: 0.06
+  tread: 0.32
+  n_up: 6
+  landing_z: 0.36
+  landing_x:
+  - 3.42
+  - 4.72
+objects:
+- name: stop_sign
+  class: stop sign
+  color: red
+  position:
+  - 4.07
+  - 0.0
+  yaw_deg: 180.0
+  support_z: 0.36
+- name: chair_green
+  class: chair
+  color: green
+  position:
+  - 6.9
+  - -0.7
+  yaw_deg: 150.0
+  support_z: 0.0
+- name: ball_orange
+  class: sports ball
+  color: orange
+  position:
+  - 6.9
+  - 0.6
+  yaw_deg: 0.0
+  support_z: 0.0
+- name: chair_red
+  class: chair
+  color: red
+  position:
+  - 8.4
+  - -0.2
+  yaw_deg: 180.0
+  support_z: 0.0

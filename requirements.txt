@@ -1,0 +1,12 @@
+mujoco>=3.2
+numpy
+onnxruntime
+pyyaml
+pillow
+ultralytics>=8.3
+opencv-python
+openai>=1.40
+google-genai>=1.30
+imageio
+imageio-ffmpeg
+matplotlib

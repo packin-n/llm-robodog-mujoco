@@ -1,0 +1,178 @@
+
+===== trial 0: goto green chair from (0.0,0.0,0) — both chairs visible: disambiguation
+[DETECT] class=chair color=green conf=0.53 bbox=[167,116,230,227]
+[DETECT] class=chair color=green conf=0.78 bbox=[287,120,345,236]
+[DETECT] class=chair color=green conf=0.91 bbox=[268,97,358,269]
+[DETECT] class=chair color=green conf=0.81 bbox=[248,49,399,313]
+[DETECT] class=chair color=green conf=0.93 bbox=[162,14,462,461]
+[DETECT] class=chair color=green conf=0.55 bbox=[145,0,416,170]
+[FOUND] class=chair color=green t=7.2 s d=0.67 m
+[MISSION] status=SUCCESS
+{'trial': 0, 'target': 'green chair', 'start': '(0,0,0)', 'note': 'both chairs visible: disambiguation', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 7.2, 'd_m': 0.67, 'searched': False, 'contact': False}
+
+===== trial 1: goto red chair from (0.0,0.0,0) — both chairs visible: disambiguation
+[DETECT] class=chair color=red conf=0.83 bbox=[404,115,468,226]
+[DETECT] class=chair color=red conf=0.86 bbox=[318,130,377,242]
+[DETECT] class=chair color=red conf=0.83 bbox=[274,112,358,269]
+[DETECT] class=chair color=red conf=0.87 bbox=[250,59,395,315]
+[DETECT] class=chair color=red conf=0.89 bbox=[165,1,460,468]
+[DETECT] class=chair color=red conf=0.76 bbox=[211,0,490,163]
+[FOUND] class=chair color=red t=6.0 s d=0.64 m
+[MISSION] status=SUCCESS
+{'trial': 1, 'target': 'red chair', 'start': '(0,0,0)', 'note': 'both chairs visible: disambiguation', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 6.0, 'd_m': 0.64, 'searched': False, 'contact': False}
+
+===== trial 2: goto blue chair from (0.0,0.0,0) — not initially visible (left)
+[SEARCH] target not visible, rotating
+[DETECT] class=chair color=blue conf=0.77 bbox=[0,111,84,243]
+[DETECT] class=chair color=blue conf=0.58 bbox=[218,105,270,207]
+[DETECT] class=chair color=blue conf=0.75 bbox=[290,120,352,241]
+[DETECT] class=chair color=blue conf=0.92 bbox=[281,81,377,261]
+[DETECT] class=chair color=blue conf=0.83 bbox=[240,42,410,334]
+[DETECT] class=chair color=blue conf=0.76 bbox=[144,1,470,472]
+[DETECT] class=chair color=blue conf=0.64 bbox=[179,0,427,165]
+[FOUND] class=chair color=blue t=9.5 s d=0.70 m
+[MISSION] status=SUCCESS
+{'trial': 2, 'target': 'blue chair', 'start': '(0,0,0)', 'note': 'not initially visible (left)', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 9.5, 'd_m': 0.7, 'searched': True, 'contact': False}
+
+===== trial 3: goto orange sports ball from (0.0,0.0,0) — not initially visible (behind)
+[SEARCH] target not visible, rotating
+[DETECT] class=sports ball color=orange conf=0.36 bbox=[0,203,35,247]
+[DETECT] class=sports ball color=orange conf=0.94 bbox=[227,150,261,184]
+[DETECT] class=sports ball color=orange conf=0.93 bbox=[294,195,338,239]
+[DETECT] class=sports ball color=orange conf=0.93 bbox=[285,230,353,298]
+[DETECT] class=sports ball color=orange conf=0.95 bbox=[268,238,379,350]
+[DETECT] class=sports ball color=orange conf=0.96 bbox=[204,318,425,479]
+[FOUND] class=sports ball color=orange t=11.4 s d=0.58 m
+[MISSION] status=SUCCESS
+{'trial': 3, 'target': 'orange sports ball', 'start': '(0,0,0)', 'note': 'not initially visible (behind)', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 11.4, 'd_m': 0.58, 'searched': True, 'contact': False}
+
+===== trial 4: goto blue sports ball from (0.0,0.0,0) — not initially visible (right-rear)
+[SEARCH] target not visible, rotating
+[DETECT] class=sports ball color=blue conf=0.91 bbox=[0,201,41,238]
+[DETECT] class=sports ball color=blue conf=0.96 bbox=[204,191,233,219]
+[DETECT] class=sports ball color=blue conf=0.92 bbox=[326,191,359,223]
+[DETECT] class=sports ball color=blue conf=0.95 bbox=[324,211,371,259]
+[DETECT] class=sports ball color=blue conf=0.77 bbox=[297,225,370,298]
+[DETECT] class=sports ball color=blue conf=0.94 bbox=[256,247,376,370]
+[DETECT] class=sports ball color=blue conf=0.54 bbox=[208,293,418,479]
+[FOUND] class=sports ball color=blue t=18.9 s d=0.62 m
+[MISSION] status=SUCCESS
+{'trial': 4, 'target': 'blue sports ball', 'start': '(0,0,0)', 'note': 'not initially visible (right-rear)', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 18.9, 'd_m': 0.62, 'searched': True, 'contact': False}
+
+===== trial 5: goto red stop sign from (0.0,0.0,0) — not initially visible (behind)
+[SEARCH] target not visible, rotating
+[DETECT] class=stop sign color=red conf=0.87 bbox=[0,105,33,174]
+[DETECT] class=stop sign color=red conf=0.92 bbox=[212,117,264,170]
+[DETECT] class=stop sign color=red conf=0.92 bbox=[289,105,353,173]
+[DETECT] class=stop sign color=red conf=0.95 bbox=[285,60,380,161]
+[DETECT] class=stop sign color=red conf=0.95 bbox=[255,0,403,155]
+[DETECT] class=stop sign color=red conf=0.95 bbox=[202,0,424,149]
+[DETECT] class=stop sign color=red conf=0.98 bbox=[106,0,527,134]
+[FOUND] class=stop sign color=red t=15.3 s d=0.67 m
+[MISSION] status=SUCCESS
+{'trial': 5, 'target': 'red stop sign', 'start': '(0,0,0)', 'note': 'not initially visible (behind)', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 15.3, 'd_m': 0.67, 'searched': True, 'contact': False}
+
+===== trial 6: goto green chair from (1.0,-2.0,90) — side start, red chair closer
+[DETECT] class=chair color=green conf=0.79 bbox=[480,111,574,222]
+[DETECT] class=chair color=green conf=0.46 bbox=[346,99,405,195]
+[DETECT] class=chair color=green conf=0.80 bbox=[280,115,350,230]
+[DETECT] class=chair color=green conf=0.88 bbox=[276,93,373,259]
+[DETECT] class=chair color=green conf=0.69 bbox=[249,53,399,324]
+[DETECT] class=chair color=green conf=0.87 bbox=[189,1,453,450]
+[DETECT] class=chair color=green conf=0.29 bbox=[90,0,621,480]
+[EVAL] contact at t=7.7: ['FR_hip', 'mapbody_lab_0']
+[DETECT] class=chair color=green conf=0.16 bbox=[360,0,639,175]
+[FOUND] class=chair color=green t=8.7 s d=0.56 m
+[MISSION] status=SUCCESS
+{'trial': 6, 'target': 'green chair', 'start': '(1,-2,90)', 'note': 'side start, red chair closer', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 8.7, 'd_m': 0.56, 'searched': False, 'contact': True}
+
+===== trial 7: goto red chair from (-1.0,1.0,-45) — diagonal start
+[SEARCH] target not visible, rotating
+[DETECT] class=chair color=red conf=0.42 bbox=[196,132,242,208]
+[DETECT] class=chair color=red conf=0.89 bbox=[313,135,354,212]
+[DETECT] class=chair color=red conf=0.54 bbox=[304,132,357,228]
+[DETECT] class=chair color=red conf=0.90 bbox=[291,118,364,248]
+[DETECT] class=chair color=red conf=0.90 bbox=[272,89,384,284]
+[DETECT] class=chair color=red conf=0.94 bbox=[239,23,421,344]
+[DETECT] class=chair color=red conf=0.85 bbox=[107,1,483,474]
+[DETECT] class=chair color=red conf=0.42 bbox=[11,179,613,478]
+[FOUND] class=chair color=red t=7.9 s d=0.65 m
+[MISSION] status=SUCCESS
+{'trial': 7, 'target': 'red chair', 'start': '(-1,1,-45)', 'note': 'diagonal start', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 7.9, 'd_m': 0.65, 'searched': True, 'contact': False}
+
+===== trial 8: goto orange sports ball from (1.0,1.0,180) — facing target
+[DETECT] class=sports ball color=orange conf=0.92 bbox=[356,187,382,212]
+[DETECT] class=sports ball color=orange conf=0.93 bbox=[293,204,319,231]
+[DETECT] class=sports ball color=orange conf=0.94 bbox=[309,194,346,232]
+[DETECT] class=sports ball color=orange conf=0.90 bbox=[305,209,363,267]
+[DETECT] class=sports ball color=orange conf=0.94 bbox=[275,241,372,339]
+[DETECT] class=sports ball color=orange conf=0.88 bbox=[239,275,399,448]
+[DETECT] class=sports ball color=orange conf=0.26 bbox=[210,281,415,479]
+[FOUND] class=sports ball color=orange t=6.7 s d=0.64 m
+[MISSION] status=SUCCESS
+{'trial': 8, 'target': 'orange sports ball', 'start': '(1,1,180)', 'note': 'facing target', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 6.7, 'd_m': 0.64, 'searched': False, 'contact': False}
+
+===== trial 9: goto red stop sign from (0.0,1.5,-90) — target at side
+[DETECT] class=stop sign color=red conf=0.91 bbox=[563,116,628,168]
+[DETECT] class=stop sign color=red conf=0.94 bbox=[378,129,413,168]
+[DETECT] class=stop sign color=red conf=0.94 bbox=[297,131,337,174]
+[DETECT] class=stop sign color=red conf=0.92 bbox=[298,116,350,174]
+[DETECT] class=stop sign color=red conf=0.93 bbox=[295,101,370,184]
+[DETECT] class=stop sign color=red conf=0.95 bbox=[263,20,384,159]
+[DETECT] class=stop sign color=red conf=0.95 bbox=[216,0,411,176]
+[DETECT] class=stop sign color=red conf=0.97 bbox=[154,0,488,132]
+[DETECT] class=stop sign color=red conf=0.98 bbox=[115,0,514,136]
+[FOUND] class=stop sign color=red t=8.5 s d=0.65 m
+[MISSION] status=SUCCESS
+{'trial': 9, 'target': 'red stop sign', 'start': '(0,1.5,-90)', 'note': 'target at side', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 8.5, 'd_m': 0.65, 'searched': False, 'contact': False}
+
+===== trial 10: goto blue chair from (2.0,0.0,180) — far start
+[SEARCH] target not visible, rotating
+[DETECT] class=chair color=blue conf=0.77 bbox=[0,20,141,313]
+[DETECT] class=chair color=blue conf=0.44 bbox=[0,126,60,227]
+[DETECT] class=chair color=blue conf=0.38 bbox=[0,123,87,223]
+[DETECT] class=chair color=blue conf=0.57 bbox=[231,87,280,168]
+[DETECT] class=chair color=blue conf=0.70 bbox=[280,137,336,229]
+[DETECT] class=chair color=blue conf=0.57 bbox=[282,113,356,238]
+[DETECT] class=chair color=blue conf=0.79 bbox=[273,84,388,279]
+[DETECT] class=chair color=blue conf=0.32 bbox=[230,27,402,341]
+[DETECT] class=chair color=blue conf=0.81 bbox=[169,1,459,434]
+[DETECT] class=chair color=blue conf=0.25 bbox=[288,0,638,164]
+[FOUND] class=chair color=blue t=22.1 s d=0.58 m
+[MISSION] status=SUCCESS
+{'trial': 10, 'target': 'blue chair', 'start': '(2,0,180)', 'note': 'far start', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 22.1, 'd_m': 0.58, 'searched': True, 'contact': False}
+
+===== trial 11: goto blue sports ball from (-1.5,-1.0,90) — not visible (behind right)
+[SEARCH] target not visible, rotating
+[DETECT] class=sports ball color=blue conf=0.92 bbox=[3,200,53,236]
+[DETECT] class=sports ball color=blue conf=0.90 bbox=[221,162,249,191]
+[DETECT] class=sports ball color=blue conf=0.93 bbox=[318,198,352,231]
+[DETECT] class=sports ball color=blue conf=0.94 bbox=[308,203,356,252]
+[DETECT] class=sports ball color=blue conf=0.91 bbox=[288,220,365,298]
+[DETECT] class=sports ball color=blue conf=0.94 bbox=[251,266,378,398]
+[DETECT] class=sports ball color=blue conf=0.95 bbox=[206,301,415,479]
+[FOUND] class=sports ball color=blue t=16.0 s d=0.61 m
+[MISSION] status=SUCCESS
+{'trial': 11, 'target': 'blue sports ball', 'start': '(-1.5,-1,90)', 'note': 'not visible (behind right)', 'detected': True, 'grounded': True, 'status': 'SUCCESS', 'reason': '', 'time_s': 16.0, 'd_m': 0.61, 'searched': True, 'contact': False}
+
+===== trial 12: goto purple chair from (0.0,0.0,0) — negative: object does not exist
+[SEARCH] target not visible, rotating
+[MISSION] status=FAIL reason=not-found-after-full-turn
+{'trial': 12, 'target': 'purple chair', 'start': '(0,0,0)', 'note': 'negative: object does not exist', 'detected': 'n/a', 'grounded': 'n/a', 'status': 'FAIL', 'reason': 'not-found-after-full-turn', 'time_s': 18.3, 'd_m': 'n/a', 'searched': True, 'contact': False}
+| # | Target | Start (x,y,yaw) | Situation | Detected | Right object | Result | t (s) | d (m) | Contact |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | green chair | (0,0,0) | both chairs visible: disambiguation | True | True | SUCCESS | 7.2 | 0.67 | no |
+| 1 | red chair | (0,0,0) | both chairs visible: disambiguation | True | True | SUCCESS | 6.0 | 0.64 | no |
+| 2 | blue chair | (0,0,0) | not initially visible (left) | True | True | SUCCESS | 9.5 | 0.7 | no |
+| 3 | orange sports ball | (0,0,0) | not initially visible (behind) | True | True | SUCCESS | 11.4 | 0.58 | no |
+| 4 | blue sports ball | (0,0,0) | not initially visible (right-rear) | True | True | SUCCESS | 18.9 | 0.62 | no |
+| 5 | red stop sign | (0,0,0) | not initially visible (behind) | True | True | SUCCESS | 15.3 | 0.67 | no |
+| 6 | green chair | (1,-2,90) | side start, red chair closer | True | True | SUCCESS | 8.7 | 0.56 | yes |
+| 7 | red chair | (-1,1,-45) | diagonal start | True | True | SUCCESS | 7.9 | 0.65 | no |
+| 8 | orange sports ball | (1,1,180) | facing target | True | True | SUCCESS | 6.7 | 0.64 | no |
+| 9 | red stop sign | (0,1.5,-90) | target at side | True | True | SUCCESS | 8.5 | 0.65 | no |
+| 10 | blue chair | (2,0,180) | far start | True | True | SUCCESS | 22.1 | 0.58 | no |
+| 11 | blue sports ball | (-1.5,-1,90) | not visible (behind right) | True | True | SUCCESS | 16.0 | 0.61 | no |
+| 12 | purple chair | (0,0,0) | negative: object does not exist | n/a | n/a | FAIL (not-found-after-full-turn) | 18.3 | n/a | no |
+
+Detection accuracy: 12/12; grounding accuracy: 12/12; approach success: 12/12; mean d (success): 0.63 m; mean time (success): 11.5 s; trials with contact: 1/13

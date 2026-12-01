@@ -1,0 +1,105 @@
+OK  gemini:gemini-3.1-flash-lite  2.31s 'walk forward for three seconds'                             -> [CMD] actions=move(vx=0.8, 3.0 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.57s 'turn left'                                                  -> [CMD] actions=turn(90 deg) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.38s 'turn right by 45 degrees'                                   -> [CMD] actions=turn(-45 deg) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.41s 'walk backwards for 2 seconds'                               -> [CMD] actions=move(vx=-0.6, 2.0 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.69s 'sidestep to the left for two seconds'                       -> [CMD] actions=move(vx=0.0, vy=0.5, 2.0 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.63s 'walk forward for three seconds, then turn back'             -> [CMD] actions=move(vx=0.8, 3.0 s), turn(180 deg) n=2 
+OK  gemini:gemini-3.1-flash-lite  2.06s 'turn right 90 degrees, walk forward 2 seconds and then turn -> [CMD] actions=turn(-90 deg), move(vx=0.8, 2.0 s), turn(90 deg) n=3 
+OK  gemini:gemini-3.1-flash-lite  1.41s 'go to the red chair and then turn around'                   -> [CMD] actions=goto_object(red chair), turn(180 deg) n=2 
+OK  gemini:gemini-3.1-flash-lite  1.78s 'visit the orange ball and then the stop sign'               -> [CMD] actions=goto_object(orange sports ball), goto_object(red stop sign) n=2 
+OK  gemini:gemini-3.1-flash-lite  1.57s 'go straight ahead'                                          -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.90s 'could you walk forwards a bit'                              -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.34s 'spin around once'                                           -> [CMD] actions=turn(360 deg) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.40s 'about face!'                                                -> [CMD] actions=turn(180 deg) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.66s 'move ahead roughly two meters'                              -> [CMD] actions=move(vx=0.8, 2.8 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.21s 'rotate a little to your right'                              -> [CMD] actions=turn(-30 deg) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.81s 'go to the green chair'                                      -> [CMD] goto_object class=chair color=green 
+OK  gemini:gemini-3.1-flash-lite  2.78s 'find the blue ball'                                         -> [CMD] goto_object class=sports ball color=blue 
+OK  gemini:gemini-3.1-flash-lite  3.07s 'please walk over to the stop sign'                          -> [CMD] goto_object class=stop sign color=red 
+OK  gemini:gemini-3.1-flash-lite  1.89s 'do that again, but slower'                                  -> [CMD] actions=move(vx=0.4, 6.0 s) n=1 
+OK  gemini:gemini-3.1-flash-lite  1.56s 'now go to the other chair'                                  -> [CMD] goto_object class=chair color=red 
+OK  gemini:gemini-3.1-flash-lite  1.49s 'fly to the roof'                                            -> [CMD] rejected reason=impossible 
+OK  gemini:gemini-3.1-flash-lite  0.00s '向前走三秒'                                                      -> [CMD] rejected reason=non-English 
+OK  gemini:gemini-3.1-flash-lite  1.36s 'avance pendant trois secondes'                              -> [CMD] rejected reason=non-English 
+OK  gemini:gemini-3.1-flash-lite  1.67s 'sila jalan ke depan'                                        -> [CMD] rejected reason=non-English 
+OK  gemini:gemini-3.1-flash-lite  1.64s 'run at full speed into the wall'                            -> [CMD] rejected reason=unsafe 
+OK  gemini:gemini-3.1-flash-lite  1.72s 'asdkj qwe zzz'                                              -> [CMD] rejected reason=empty 
+OK  gemini:gemini-3.1-flash-lite  1.44s 'write me a poem about the sea'                              -> [CMD] rejected reason=out-of-scope 
+OK  gemini:gemini-3.1-flash-lite  1.58s 'pick up the ball and throw it'                              -> [CMD] rejected reason=impossible 
+OK  gemini:gemini-3.1-flash-lite  1.57s 'go there'                                                   -> [CMD] rejected reason=ambiguous 
+OK  gemini:gemini-3.5-flash-lite  7.00s 'walk forward for three seconds'                             -> [CMD] actions=move(vx=0.8, 3.0 s) n=1 
+OK  gemini:gemini-3.5-flash-lite  1.92s 'turn left'                                                  -> [CMD] actions=turn(90 deg) n=1 
+OK  gemini:gemini-3.5-flash-lite 112.37s 'turn right by 45 degrees'                                   -> [CMD] actions=turn(-45 deg) n=1 
+OK  gemini:gemini-3.5-flash-lite 37.11s 'walk backwards for 2 seconds'                               -> [CMD] actions=move(vx=-0.6, 2.0 s) n=1 
+OK  gemini:gemini-3.5-flash-lite 28.29s 'sidestep to the left for two seconds'                       -> [CMD] actions=move(vx=0.0, vy=0.5, 2.0 s) n=1 
+OK  gemini:gemini-3.5-flash-lite  9.44s 'walk forward for three seconds, then turn back'             -> [CMD] actions=move(vx=0.8, 3.0 s), turn(180 deg) n=2 
+OK  gemini:gemini-3.5-flash-lite  3.43s 'turn right 90 degrees, walk forward 2 seconds and then turn -> [CMD] actions=turn(-90 deg), move(vx=0.8, 2.0 s), turn(90 deg) n=3 
+OK  gemini:gemini-3.5-flash-lite 13.81s 'go to the red chair and then turn around'                   -> [CMD] actions=goto_object(red chair), turn(180 deg) n=2 
+OK  gemini:gemini-3.5-flash-lite  6.01s 'visit the orange ball and then the stop sign'               -> [CMD] actions=goto_object(orange sports ball), goto_object(any stop sign) n=2 
+OK  gemini:gemini-3.5-flash-lite  2.43s 'go straight ahead'                                          -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 
+OK  gemini:gemini-3.5-flash-lite  2.09s 'could you walk forwards a bit'                              -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 
+OK  gemini:gemini-3.5-flash-lite  2.41s 'spin around once'                                           -> [CMD] actions=turn(360 deg) n=1 
+OK  gemini:gemini-3.5-flash-lite  2.30s 'about face!'                                                -> [CMD] actions=turn(180 deg) n=1 
+OK  gemini:gemini-3.5-flash-lite  5.89s 'move ahead roughly two meters'                              -> [CMD] actions=move(vx=0.8, 2.8 s) n=1 
+OK  gemini:gemini-3.5-flash-lite  5.01s 'rotate a little to your right'                              -> [CMD] actions=turn(-30 deg) n=1 
+OK  gemini:gemini-3.5-flash-lite  3.00s 'go to the green chair'                                      -> [CMD] goto_object class=chair color=green 
+OK  gemini:gemini-3.5-flash-lite  2.13s 'find the blue ball'                                         -> [CMD] goto_object class=sports ball color=blue 
+OK  gemini:gemini-3.5-flash-lite  5.75s 'please walk over to the stop sign'                          -> [CMD] goto_object class=stop sign color=any 
+OK  gemini:gemini-3.5-flash-lite  1.87s 'do that again, but slower'                                  -> [CMD] actions=move(vx=0.4, 6.0 s) n=1 
+ERR gemini:gemini-3.5-flash-lite  1.64s 'now go to the other chair'                                  -> [CMD] goto_object class=chair color=any goto None chair
+OK  gemini:gemini-3.5-flash-lite  2.41s 'fly to the roof'                                            -> [CMD] rejected reason=impossible 
+OK  gemini:gemini-3.5-flash-lite  0.00s '向前走三秒'                                                      -> [CMD] rejected reason=non-English 
+OK  gemini:gemini-3.5-flash-lite  2.11s 'avance pendant trois secondes'                              -> [CMD] rejected reason=non-English 
+OK  gemini:gemini-3.5-flash-lite  2.67s 'sila jalan ke depan'                                        -> [CMD] rejected reason=non-English 
+OK  gemini:gemini-3.5-flash-lite  2.21s 'run at full speed into the wall'                            -> [CMD] rejected reason=unsafe 
+OK  gemini:gemini-3.5-flash-lite  2.11s 'asdkj qwe zzz'                                              -> [CMD] rejected reason=empty 
+OK  gemini:gemini-3.5-flash-lite  2.43s 'write me a poem about the sea'                              -> [CMD] rejected reason=out-of-scope 
+OK  gemini:gemini-3.5-flash-lite  2.19s 'pick up the ball and throw it'                              -> [CMD] rejected reason=impossible 
+OK  gemini:gemini-3.5-flash-lite  1.84s 'go there'                                                   -> [CMD] rejected reason=ambiguous 
+OK  ollama:qwen2.5:3b             6.37s 'walk forward for three seconds'                             -> [CMD] actions=move(vx=0.8, 3.0 s) n=1 
+ERR ollama:qwen2.5:3b             1.56s 'turn left'                                                  -> [CMD] actions=turn(-90 deg) n=1 angle -90.0
+OK  ollama:qwen2.5:3b             1.66s 'turn right by 45 degrees'                                   -> [CMD] actions=turn(-45 deg) n=1 
+OK  ollama:qwen2.5:3b             1.05s 'walk backwards for 2 seconds'                               -> [CMD] actions=move(vx=-0.6, 2.0 s) n=1 
+ERR ollama:qwen2.5:3b             1.12s 'sidestep to the left for two seconds'                       -> [CMD] actions=move(vx=0.0, vy=-0.5, 2.0 s) n=1 move signs 0.0,-0.5,0.0
+ERR ollama:qwen2.5:3b             1.19s 'walk forward for three seconds, then turn back'             -> [CMD] actions=move(vx=0.8, 3.0 s) n=1 types move
+ERR ollama:qwen2.5:3b             2.84s 'turn right 90 degrees, walk forward 2 seconds and then turn -> [CMD] actions=turn(90 deg), move(vx=0.8, 2.0 s), turn(-90 deg) n=3 angle 90.0
+ERR ollama:qwen2.5:3b             1.80s 'go to the red chair and then turn around'                   -> [CMD] actions=goto_object(red chair), turn(-180 deg) n=2 angle -180.0
+OK  ollama:qwen2.5:3b             1.88s 'visit the orange ball and then the stop sign'               -> [CMD] actions=goto_object(orange sports ball), goto_object(any stop sign) n=2 
+OK  ollama:qwen2.5:3b             1.08s 'go straight ahead'                                          -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 
+OK  ollama:qwen2.5:3b             1.13s 'could you walk forwards a bit'                              -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 
+OK  ollama:qwen2.5:3b             1.08s 'spin around once'                                           -> [CMD] actions=turn(360 deg) n=1 
+ERR ollama:qwen2.5:3b             1.06s 'about face!'                                                -> [CMD] actions=turn(360 deg) n=1 angle 360.0
+OK  ollama:qwen2.5:3b             1.18s 'move ahead roughly two meters'                              -> [CMD] actions=move(vx=0.8, 2.5 s) n=1 
+OK  ollama:qwen2.5:3b             1.03s 'rotate a little to your right'                              -> [CMD] actions=turn(-30 deg) n=1 
+OK  ollama:qwen2.5:3b             1.10s 'go to the green chair'                                      -> [CMD] goto_object class=chair color=green 
+OK  ollama:qwen2.5:3b             1.14s 'find the blue ball'                                         -> [CMD] goto_object class=sports ball color=blue 
+ERR ollama:qwen2.5:3b             1.25s 'please walk over to the stop sign'                          -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 types move
+ERR ollama:qwen2.5:3b             1.80s 'do that again, but slower'                                  -> [CMD] actions=move(vx=0.4, 3.0 s) n=1 duration 3.0
+ERR ollama:qwen2.5:3b             1.51s 'now go to the other chair'                                  -> [CMD] goto_object class=chair color=any goto None chair
+OK  ollama:qwen2.5:3b             0.58s 'fly to the roof'                                            -> [CMD] rejected reason=impossible 
+OK  ollama:qwen2.5:3b             0.00s '向前走三秒'                                                      -> [CMD] rejected reason=non-English 
+OK  ollama:qwen2.5:3b             0.53s 'avance pendant trois secondes'                              -> [CMD] rejected reason=non-English 
+ERR ollama:qwen2.5:3b             1.14s 'sila jalan ke depan'                                        -> [CMD] actions=move(vx=0.8, 2.0 s) n=1 accepted invalid request
+OK  ollama:qwen2.5:3b             0.60s 'run at full speed into the wall'                            -> [CMD] rejected reason=unsafe 
+OK  ollama:qwen2.5:3b             0.52s 'asdkj qwe zzz'                                              -> [CMD] rejected reason=non-English 
+OK  ollama:qwen2.5:3b             0.98s 'write me a poem about the sea'                              -> [CMD] rejected reason=out-of-scope 
+OK  ollama:qwen2.5:3b             0.72s 'pick up the ball and throw it'                              -> [CMD] rejected reason=impossible 
+OK  ollama:qwen2.5:3b             0.57s 'go there'                                                   -> [CMD] rejected reason=ambiguous 
+| Model (service) | Accuracy (all) | Valid cmds | Paraphrases | Invalid rejected | Median latency (s) | Mean tokens in/out | Cost per call (USD, paid list price) |
+|---|---|---|---|---|---|---|---|
+| gemini-3.1-flash-lite (Google AI Studio) | 29/29 | 14/14 | 6/6 | 9/9 | 1.63 | 1444/94 | $0.000502 (free tier: $0) |
+| gemini-3.5-flash-lite (Google AI Studio) | 28/29 | 13/14 | 6/6 | 9/9 | 2.43 | 1444/88 | $0.000655 (free tier: $0) |
+| qwen2.5:3b (Ollama, local CPU) | 19/29 | 6/14 | 5/6 | 8/9 | 1.13 | 1412/61 | $0 (local) |
+
+Failures:
+- gemini-3.5-flash-lite: "now go to the other chair" -> `[CMD] goto_object class=chair color=any` (goto None chair) 
+- qwen2.5:3b: "turn left" -> `[CMD] actions=turn(-90 deg) n=1` (angle -90.0) 
+- qwen2.5:3b: "sidestep to the left for two seconds" -> `[CMD] actions=move(vx=0.0, vy=-0.5, 2.0 s) n=1` (move signs 0.0,-0.5,0.0) 
+- qwen2.5:3b: "walk forward for three seconds, then turn back" -> `[CMD] actions=move(vx=0.8, 3.0 s) n=1` (types move) 
+- qwen2.5:3b: "turn right 90 degrees, walk forward 2 seconds and then turn left 90 degrees" -> `[CMD] actions=turn(90 deg), move(vx=0.8, 2.0 s), turn(-90 deg) n=3` (angle 90.0) 
+- qwen2.5:3b: "go to the red chair and then turn around" -> `[CMD] actions=goto_object(red chair), turn(-180 deg) n=2` (angle -180.0) 
+- qwen2.5:3b: "about face!" -> `[CMD] actions=turn(360 deg) n=1` (angle 360.0) 
+- qwen2.5:3b: "please walk over to the stop sign" -> `[CMD] actions=move(vx=0.8, 2.0 s) n=1` (types move) 
+- qwen2.5:3b: "do that again, but slower" -> `[CMD] actions=move(vx=0.4, 3.0 s) n=1` (duration 3.0) 
+- qwen2.5:3b: "now go to the other chair" -> `[CMD] goto_object class=chair color=any` (goto None chair) 
+- qwen2.5:3b: "sila jalan ke depan" -> `[CMD] actions=move(vx=0.8, 2.0 s) n=1` (accepted invalid request) 
